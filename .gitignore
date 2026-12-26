@@ -1,0 +1,56 @@
+# Local builds, application data and release assets
+/.build/
+/dist/
+/build/
+/android/build/
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+node_modules/
+*.exe
+*.exe~
+*.apk
+*.aab
+*.apks
+*.zip
+*.log
+*.tmp
+*.bak
+*.out
+*.prof
+*.test
+coverage.*
+# Keep the Go icon resource, icon artwork and Gradle wrapper under version control.
+
+# Local configuration, Android debug identities and signing material
+local.properties
+key.properties
+keystore.properties
+signing.properties
+.env
+.env.*
+!.env.example
+*.keystore*
+*.jks*
+*.p12
+*.pfx
+*.pem
+*.key
+*.pk8
+adbkey*
+.android/
+*.avd/
+
+# Machine-specific tools and local notes
+/AGENTS.md
+/HANDOFF.md
+/ACCEPTANCE.md
+.codex/
+.agents/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini

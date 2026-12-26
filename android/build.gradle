@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application' version '8.5.2'
+    id 'org.jetbrains.kotlin.android' version '1.9.24'
+}
+android {
+    namespace 'dev.lanclip'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'dev.lanclip'
+        minSdk 29
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        testInstrumentationRunner 'android.test.InstrumentationTestRunner'
+    }
+    sourceSets.main.assets.srcDir '../web'
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
+    signingConfigs {
+        if (System.getenv('LANCLIP_STORE')) {
+            localRelease {
+                storeFile file(System.getenv('LANCLIP_STORE'))
+                storePassword System.getenv('LANCLIP_STORE_PASSWORD')
+                keyAlias System.getenv('LANCLIP_ALIAS')
+                keyPassword System.getenv('LANCLIP_KEY_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            signingConfig System.getenv('LANCLIP_STORE') ? signingConfigs.localRelease : signingConfigs.debug
+        }
+    }
+}

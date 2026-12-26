@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=lf
+*.png binary
+*.ico binary
+*.syso binary
+*.jar binary
+/lanclip_windows_amd64.syso linguist-generated=true
+/android/src/main/res/drawable-nodpi/lanclip_foreground.png linguist-generated=true

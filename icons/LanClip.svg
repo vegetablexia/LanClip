@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 512 512">
+  <title>LanClip</title>
+  <defs>
+    <linearGradient id="back" x1="0.18" y1="0" x2=".7" y2="1">
+      <stop stop-color="#a6fffa"/>
+      <stop offset=".47" stop-color="#33e4ff"/>
+      <stop offset=".83" stop-color="#3892ff"/>
+      <stop offset="1" stop-color="#5050e7"/>
+    </linearGradient>
+    <linearGradient id="edge" x1=".05" y1=".04" x2=".8" y2=".93">
+      <stop stop-color="#ffe9ff"/><stop offset=".45" stop-color="#bd99ff"/>
+      <stop offset=".75" stop-color="#7946fe"/><stop offset="1" stop-color="#a49bff"/>
+    </linearGradient>
+    <linearGradient id="face" x1=".06" y1="0" x2=".86" y2="1">
+      <stop stop-color="#f3afff"/><stop offset=".24" stop-color="#ba6bff"/>
+      <stop offset=".54" stop-color="#8340ff"/><stop offset=".83" stop-color="#532df3"/>
+      <stop offset="1" stop-color="#3a52ff"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1=".12" x2=".44" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".62" stop-color="#fdfaff"/><stop offset="1" stop-color="#c2ebff"/>
+    </linearGradient>
+    <linearGradient id="glint" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".27"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <path id="sheet" d="M218 24H416C469 24 499 58 489 112L445 337C437 379 410 402 367 402H167C118 402 87 369 97 316L141 91C149 48 176 24 218 24Z"/>
+    <path id="flash" d="M333 74C340 67 351 73 348 83L314 181H399C410 181 413 193 406 200L250 354C242 362 231 355 235 344L271 241H184C174 241 170 230 177 223Z"/>
+  </defs>
+  <path fill="url(#back)" d="M115 108C82 111 60 134 54 169L16 385C5 445 40 488 101 488H309C349 488 378 467 388 429H157C95 429 57 383 70 316Z"/>
+  <use xlink:href="#sheet" transform="translate(0 9)" fill="#3720bf"/>
+  <use xlink:href="#sheet" fill="url(#face)" stroke="url(#edge)" stroke-width="5"/>
+  <path fill="url(#glint)" d="M151 95Q163 33 223 33H413Q478 33 480 94C317 92 253 194 122 238Z"/>
+  <use xlink:href="#flash" transform="translate(0 9)" fill="#441ac8" opacity=".5"/>
+  <use xlink:href="#flash" fill="url(#bolt)"/>
+</svg>
